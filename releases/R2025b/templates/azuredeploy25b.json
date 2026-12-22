@@ -306,7 +306,7 @@
             }
         },
         "_artifactsLocation": "https://mwappdeployment.blob.core.windows.net/artifacts-r2025b/",
-        "_artifactsLocationSasToken": "?sp=r&st=2025-09-08T19:30:14Z&se=2028-10-01T03:45:14Z&spr=https&sv=2024-11-04&sr=c&sig=zqkY%2F4P6brvk0gNp9JNyerMgPxE7%2FBlvAy3KD23S04Y%3D"
+        "_artifactsLocationSasToken": "?sp=r&st=2026-12-22T14:54:55Z&se=2028-03-31T22:09:55Z&spr=https&sv=2026-02-06&sr=c&sig=1FxwVXc8D0kCqvuN3PB9zJk6Ekmci8ZoWozTFuVPGdI%3D"
     },
     "resources": [
         {
